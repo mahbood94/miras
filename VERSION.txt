@@ -1,0 +1,12 @@
+Project: Boursek Android Native
+Version: 0.6.4
+Version code: 64
+API feature baseline: 0.6.3
+Build configuration revision: 0.6.4-buildfix-2
+Android Gradle Plugin: 8.13.2
+Gradle: 8.14.4
+Kotlin Android / Compose: 2.3.21
+Compose BOM: 2026.06.01
+Chaquopy: 17.2.0
+compileSdk: 36
+APK artifact: Boursek-Android-Native-0.6.4-debug
